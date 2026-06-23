@@ -1,0 +1,12 @@
+Chloe Lim,lim@gmail.com,111222333,password2
+Wendy,iswendynotwendu@gmail.com,01987654321,wendysuperbeauty
+YinSen,ys0base1@gmail.com,011100520521,ysnanshen
+Eunice ,niceeu@gmail.com,0159874632,password3
+Wai Wai,waiwai@gmail.com,0147896523,password4
+Xin Mei,xinmei@gmail.com,0147852369,password5
+John,johnjohn@gmail.com,0187954632,johnjohnjohn
+tan,tan@gmail.com,0123698547,tantan
+micky,micky123@gmail.com,0123556988,iLovemickymouse
+xiaoai,xa2004@gmail.com,01234567,1234554321
+OR,OR@gmail.com,0123, 
+ming ming ming,ming@gmail.com,0123456789,mingmingjiubuxihuanqianshou

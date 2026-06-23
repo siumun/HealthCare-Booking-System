@@ -1,0 +1,15 @@
+1. How do I register for an account?|You can register using your email address or mobile phone number on our registration page.
+2. How do I book a doctor's appointment?|After logging in, go to the "Book a Doctor" page, filter by specialty, date, and time, select a suitable doctor, and confirm your appointment.
+3. Can I cancel or modify my appointment?|Yes, you can cancel or modify upcoming appointments in the "My Appointments" section, subject to the doctor's or clinic's policies.
+4. What payment methods are supported?|We accept credit/debit cards, e-wallets, and bank transfers for expedited bookings or deposit payments.
+5. How do I update my personal information?|Navigate to "Account Settings" to update your email, phone number, password, or other personal details.
+6. Can I see a doctor's availability and details before booking?|Yes, the system displays each doctor's available schedule, along with their introduction and evaluations.
+7. How does the online consultation feature work?|Before your consultation, you can fill out an online form describing your symptoms, medical history, and duration of issues. The doctor will review this information in advance.
+8. Is this system suitable for emergencies?|No, this system is for non-emergency consultations only. In emergencies, call emergency services or visit the nearest hospital immediately.
+9. How do I view my past and upcoming appointments?|All your appointments are listed in the "My Appointments" section, where you can track and manage them.
+10. How can I delete my account and personal data?|You can request account deletion in "Account Settings" or contact customer support. Note that all data will be permanently removed.
+11. What should I do if I miss my scheduled appointment?|If you miss an appointment, you can reschedule it in the "My Appointments" section. Note that some clinics may charge a fee for missed appointments.
+12. Can I book appointments for family members?|Yes, you can book appointments for family members if their profiles are linked to your account. Ensure their personal and medical details are up-to-date.
+13. How do I know if my appointment booking is confirmed?|After booking, you\'92ll receive an email/SMS confirmation with the appointment details. You can also check the status in "My Appointments."
+14. Is my personal and medical data secure?|Yes, we use encryption and strict privacy policies to protect your data. Only authorized doctors can access your medical records when necessary.
+15. What if the doctor is unavailable after I book an appointment?|In rare cases, if the doctor cancels, you\'92ll be notified immediately and offered alternative time slots or a refund if applicable.
